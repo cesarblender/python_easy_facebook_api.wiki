@@ -1,1 +1,1 @@
-# Python Easy Facebook API** Wiki
+# Python Easy Facebook API Wiki
